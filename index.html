@@ -1,171 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile - Rajat Sharma</title>
   <style>
-    /* Improve the overall page width and alignment */
     body {
-        font-family: Arial, sans-serif;
-        background-color: #f4f6f9;
-        margin: 0;
-        padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      line-height: 1.6;
     }
 
-    /* Make the main heading more presentable */
-    h1 {
-        background-color: #172554;
-        color: white;
-        text-align: center;
-        padding: 1px;
-        border-radius: 8px;
-        font-size: 32px;
+    .profile-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #172554;
+      color: white;
+      padding: 25px 35px;
+      border-radius: 10px;
     }
 
-    /* Use the available screen space properly */
-    body {
-        max-width: 1100px;
-        margin: auto;
-    }
-    .Profile-pic 
-    {
-      width: 140px; 
-      height: 140px;
+    .profile-header h1 { margin: 0; font-size: 30px; }
+    .profile-header p { margin: 5px 0; color: #cbd5e1; }
+
+    .profile-pic {
+      width: 130px;
+      height: 130px;
       border-radius: 50%;
       object-fit: cover;
-      display: block;
-      margin: 10px;
-      margin-right: 20px;
       border: 4px solid white;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      margin-left: 20px;
     }
-    /* Profile Header Layout */
-.profile-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #172554;
-    padding: 25px 35px;
-    border-radius: 10px;
-    color: white;
-}
 
-/* Heading */
-.heading h1 {
-    color: white;
-    margin: 0;
-    font-size: 30px;
-}
+    nav { text-align: center; margin: 15px 0; }
+    nav a { margin: 0 10px; }
 
-.heading p {
-    color: #cbd5e1;
-    margin: 5px 0;
-}
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-/* Profile Picture */
-.profile-pic {
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid white;
-    margin-left: 20px;
-}
+    section {
+      background-color: white;
+      padding: 10px 25px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
 
-/* Mobile View */
-@media (max-width: 600px) {
-    .profile-header {
+    h2 {
+      color: #172554;
+      border-bottom: 2px solid #172554;
+      padding-bottom: 5px;
+    }
+
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+    th { background-color: #172554; color: white; }
+    tr:nth-child(even) { background-color: #f1f5f9; }
+
+    footer { text-align: center; font-size: 14px; }
+
+    @media (max-width: 600px) {
+      .profile-header {
         flex-direction: column-reverse;
         text-align: center;
         gap: 15px;
+      }
+      .profile-pic { margin: 0; }
     }
-
-    .profile-pic {
-        margin: 0;
-    }
-}
-</style>
-  <meta charset="UTF-8">
-  <title>Personal Profile - Rajat Sharma</title>
+  </style>
 </head>
-<body>
-  <!-- Profile Header -->
-<div class="profile-header">
+<body id="top">
 
-    <div class="heading">
-        <h1>Personal Profile: Rajat Sharma</h1>
-        <p>B.E. Computer Science & Engineering</p>
-        <p>Chitkara University</p>
+  <header class="profile-header">
+    <div>
+      <h1>Rajat Sharma</h1>
+      <p>B.E. Computer Science &amp; Engineering</p>
+      <p>Chitkara University</p>
     </div>
+    <img src="images/RAJAT.PNG" alt="Rajat Sharma" class="profile-pic">
+  </header>
 
-    <img src="images/RAJAT.PNG"
-         alt="Rajat Sharma"
-         class="Profile-pic">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-</div>
-  <hr>
- 
-  <h2>About Me</h2>
-  <p class="drop-cap">
-    My self <strong>Rajat Sharma</strong> (Roll No. 2610990392, iAlpha - Group 15).
-    Currently pursuing 
-    <em>B.E. Computer Science &amp; Engineering</em> from
-    <strong><u>Chitkara University</u></strong>. I have completed my higher studies from M.D.K Arya sr. sec. school
-    During my schooling i developed a strong interest in <strong><em>web developement and cyber security</em></strong>
-    which led me to pursue my career in field of engineering.
-  </p>
-  <p>
-    During my initial months of my studies I developed strong interest in <strong><em>problem solving and
-    critical thinking</em></strong>.
-  </p>
-  
- 
-  <h2>Academic Details</h2>
-  <h3>Course</h3>
-  <ul class="fruits">
-    <li>Introduction to Web Technologies (26CSE0106)</li>
-    <li>Fundamental of computer Science (26CSE0107)</li>
-    <li>Linear Algebra And Calculas (26CSE0108)</li>
-    <li>Structured Programming Concepts (26CSE0109)</li>
-  </ul>
-  <h3>Semester</h3>
-  <p>1st Semester, Session 2026-2027</p>
- 
-  <h2 class="underline">Skills</h2>
-  <p>
-    <b>Languages:</b> HTML5, C, CSS<br>
-    <b>Tools:</b> VS Code, Chrome Developer Tools
-  </p>
-  <!-- Career Objective -->
-<h2>Career Objective</h2>
-<p>
-    My goal is to develop my technical knowledge
-    and build a successful career in Computer Science.
-    I am particularly interested in Web Development
-    and Cyber Security.
-</p>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am <strong>Rajat Sharma</strong>, currently pursuing
+      <em>B.E. Computer Science &amp; Engineering</em> at Chitkara University.
+      I completed my senior secondary education at M.D.K. Arya Sr. Sec. School,
+      where I became curious about technology. I am currently exploring
+      <strong>different fields in computer science</strong> to find what suits me best.
+    </p>
+    <p>
+      In my first months at university, I have also become interested in
+      <strong>problem solving and critical thinking</strong>.
+    </p>
+  </section>
 
-<!-- Projects -->
-<h2>Projects</h2>
-<ul>
-    <li>
-        <strong>Personal Profile Website:</strong>
-        Created a personal profile webpage using
-        HTML to showcase my academic details,
-        skills and interests.
-    </li>
-</ul>
+  <section id="academics">
+    <h2>Academic Details</h2>
+    <p>1st Semester, Session 2026-2027</p>
+    <table>
+      <tr><th>Course Code</th><th>Course Name</th></tr>
+      <tr><td>26CSE0106</td><td>Introduction to Web Technologies</td></tr>
+      <tr><td>26CSE0107</td><td>Fundamentals of Computer Science</td></tr>
+      <tr><td>26CSE0108</td><td>Linear Algebra and Calculus</td></tr>
+      <tr><td>26CSE0109</td><td>Structured Programming Concepts</td></tr>
+    </table>
+  </section>
 
- 
- 
-  <h2>Contact and Links</h2>
-  <p>
-    E-mail: <a href="mailto:rajat17sharma11@gmail.com">rajat17sharma11@gmail.com</a><br>
-    University website:
-    <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a><br>
-    Learn HTML:
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Docs</a><br>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Languages:</strong> HTML5, CSS, C</li>
+      <li><strong>Tools:</strong> VS Code, Chrome Developer Tools, GitHub</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Career Objective</h2>
+    <p>
+      My goal is to strengthen my technical knowledge and build a successful
+      career in Computer Science. I am exploring areas such as Web Development
+      and Cyber Security before choosing a specialisation.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>Personal Profile Website:</strong> A webpage built with HTML and
+        CSS to showcase my academics, skills and interests, hosted on GitHub Pages.
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact and Links</h2>
+    <p>
+      E-mail: <a href="mailto:rajat17sharma11@gmail.com">rajat17sharma11@gmail.com</a><br>
+      GitHub: <a href="https://github.com/rajat-sharma17" target="_blank">rajat-sharma17</a><br>
+      University: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a>
+    </p>
+  </section>
+
+  <footer>
     <a href="#top">Go to top</a>
-  </p>
- 
-  <!-- End of the page -->
+  </footer>
+
 </body>
 </html>
