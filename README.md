@@ -1,55 +1,46 @@
-Personal Profile Website
+# Personal Profile Website
 
-A simple personal profile website built using HTML as part of my journey into web development.
+A personal profile webpage built with HTML and CSS as an introduction to web development.
 
-About the Project
+**Live site:** https://rajat-sharma17.github.io/personal-profile-webpage-/
 
-This project is a basic personal webpage that introduces me and presents my profile using fundamental HTML elements.
+## About the Project
 
-It is one of my initial hands-on projects as a Computer Science student, helping me understand the structure and fundamentals of web development.
+This is one of my first projects from my 1st semester of B.E. Computer Science & Engineering at Chitkara University. It introduces me and shows my academic details, skills, career objective and projects.
 
-Technologies Used
+## Features
 
-* HTML5
+- Profile header with photo, name and course
+- Navigation links that jump to each section
+- Sections for About Me, Academic Details, Skills, Career Objective, Projects and Contact
+- Course table with codes and names
+- Responsive layout that works on phones and computers
+- Hosted live with GitHub Pages
 
-Features
+## Technologies Used
 
-* Personal introduction
-* Structured headings and paragraphs
-* Text formatting
-* Image integration
-* Hyperlinks
-* Line breaks and horizontal rules
+- HTML5
+- CSS3 (Flexbox, media queries)
+- GitHub Pages
+- VS Code
 
-Project Structure
+## What I Learned
 
-personal-profile-website/
+- Structuring a page with headings, lists, tables, images and links
+- Styling a layout with CSS
+- Making a page mobile-friendly
+- Publishing a website with Git and GitHub
+
+## Project Structure
+
+```
 ├── index.html
 ├── images/
 └── README.md
+```
 
-How to Run
+## Author
 
-1. Clone this repository.
-2. Open the project folder.
-3. Open index.html in your web browser.
-
-What I Learned
-
-* Understanding basic HTML document structure.
-* Working with HTML tags and attributes.
-* Adding images and hyperlinks.
-* Organizing webpage content.
-* Creating my first personal webpage.
-
-Future Improvements
-
-* Improve the visual design using CSS.
-* Add responsive layouts.
-* Enhance the overall user experience.
-
-⸻
-
-Created by Rajat Sharma
-
-Learning, building and improving one project at a time.
+**Rajat Sharma**
+B.E. Computer Science & Engineering, Chitkara University
+GitHub: [rajat-sharma17](https://github.com/rajat-sharma17)
